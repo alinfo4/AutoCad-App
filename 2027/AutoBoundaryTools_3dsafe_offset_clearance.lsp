@@ -9,6 +9,15 @@ Enter clearance offset distance <0.000>:
 	• Press Enter (or type 0): No offset is applied—it uses the exact shape you draw.
 2. Change Offset Anytime (AUTOOFFSET): You can also run the AUTOOFFSET command at any time while working to update the clearance distance without turning the reactor off.
 3. Pure ActiveX Offset (vla-Offset): Uses ActiveX vla-Offset with automatic area comparison (> newArea oldArea) so it always picks the outward expanded loop regardless of whether you drew your rectangle/polyline clockwise or counter-clockwise.
+
+
+How to Restore Removed Equipment Area Right Now
+
+1. Run ABU (AutoBoundary), click your existing walking clearance boundary to lock onto it, and enter the same clearance offset distance (or 0 if you draw the full clearance patch).
+2. Draw a rectangle, circle, or polyline over the cutout notch or hole where the removed equipment used to sit (make sure it slightly overlaps or touches the edges of the cutout).
+3. ABU automatically fuses that area back into your walking clearance boundary, seamlessly healing the notch or filling the interior hole!
+
+
 |;
 (vl-load-com)
 
