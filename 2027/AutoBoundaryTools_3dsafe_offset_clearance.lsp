@@ -17,8 +17,16 @@ How to Restore Removed Equipment Area Right Now
 2. Draw a rectangle, circle, or polyline over the cutout notch or hole where the removed equipment used to sit (make sure it slightly overlaps or touches the edges of the cutout).
 3. ABU automatically fuses that area back into your walking clearance boundary, seamlessly healing the notch or filling the interior hole!
 
+(defun C:ABU () (C:AutoBoundary)) ; Toggle Union (Add) mode
+(defun C:ABS () (C:AutoSubtract)) ; Toggle Subtract (Cut) mode
+(defun C:ABM () (C:AutoMode))     ; Pick mode [Union/Subtract/Off]
+(defun C:ABO () (C:AutoOffset))   ; Set clearance offset distance
+(defun C:ABP () (C:AutoPick))     ; Pick / switch locked boundary
 
 |;
+
+;; --- TOOL METADATA ---
+(setq *tool-commands* '("abu" "abs" "abm" "abo" "abp"))
 (vl-load-com)
 
 ;; Clean up any stale reactor & restore system variables if reloading the file
