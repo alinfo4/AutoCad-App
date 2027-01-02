@@ -39,11 +39,14 @@
 	
     ("`bx" . "block: explode all") ("`bn" . "block: new") ("`b0" . "block: layer 0 all props.")
 	
-    ("tk" . "dwg library/browser")
+    
 	
     ("jump2next" . "jump to next") ("jump2prev" . "jump to prev") ("jmg" . "jump file manage") ("jump2first" . "jump to first")
-    ("jumpfolderfiles" . "choose file from jumpfoler") ("j2recentfile" . "jump to recent used files") ("js" . "change folder manually")
-    ("jfd" . "jumpfolder delete") ("`jfr" . "jumpfolder recent") ("`jb" . "jump back") ("`jfav" . "jump favorites") ("g2f" . "go to file folder")
+    ("jumpfolderfiles" . "choose file from jumpfoler") ("j2recentfile" . "jump to recent used files") ("js" . "change folder manually") ("jfd" . "jumpfolder delete") ("`jfr" . "jumpfolder recent") ("`jb" . "jump back") ("`jfav" . "jump favorites") ("g2f" . "go to file folder") ("pll" . "purge") ("pll+" . "purge+") ("`q" . "quit & close") ("`w" . "save & close")
+	
+	("tk" . "dwg library/browser")
+	
+	("`p" . "plot: quick") ("`p0" . "plot: dialog")
 	
     ("`l00" . "layer: select and act (* support) ") ("`lf" . "layer: freeze") ("`ll" . "layer: lock") ("`lo" . "layer: off")
     ("`lwf" . "layer: (*) freeze") ("`lwl" . "layer: (*) lock") ("`lwo" . "layer: (*) off") ("`lvf" . "layer: vp freeze")
@@ -52,9 +55,7 @@
     ("`mv" . "move in direction") ("m45" . "move at 45 deg")
 	
     ("`pln" . "polyline: new") ("`plc" . "polyline: continue") ("`pch" . "polyline: convexhull")
-    ("`pl1" . "polygon: 1") ("`pl2" . "polygon: 2")
-	
-    ("`p" . "plot: quick") ("`p0" . "plot: dialog")
+    ("`pl1" . "polygon: 1") ("`pl2" . "polygon: 2")    
 	
     ("`rgbm" . "xref rgb change mode") ("`rgbx" . "xref rgb change") ("`rgbc" . "host rgb change") ("`c2l" . "color to layer")
 	
@@ -77,7 +78,7 @@
 	
 	("`sc" . "check structure") ("`dim" . "check if dimension is changed") ("`dim2" . "check if dimension is changed2") ("`d0" . "real dist and copy") ("`dx" . "x dist & copy") ("`dy" . "y dist & copy") ("`dz" . "z dist & copy") 
 
-	("q1" . "quick line") ("q2" . "quick circle") ("q3" . "quick rectangle") ("q4" . "quick polyline") ("qx" . "quick cross & lock") ("xl2" . "quick...") ("fbc" . "front-back clip") ("fbe" . "front-back clip end") ("ob2wo" . "object to wipeout") ("w1" . "object to wipeout") ("w2" . "bring to back") ("w3" . "bring to front") ("gnn" . "group new") ("gxx" . "group explode") ("gpu" . "group purge") ("gaa" . "add to group") ("ssm" . "select similar match") ("`os" . "offset & strech") ("revlayer" . "create reversion layer") ("revl" . "create reversion layer") ("nc" . "ncopy") ("pll" . "purge") ("pll+" . "purge+") ("`q" . "quit & close") ("`w" . "save & close") ("`t" . "super trim") ("z0" . "zero z coordinate")
+	("q1" . "quick line") ("q2" . "quick circle") ("q3" . "quick rectangle") ("q4" . "quick polyline") ("qx" . "quick cross & lock") ("fbc" . "front-back clip") ("fbe" . "front-back clip end") ("w1" . "object to wipeout") ("w2" . "bring to back") ("w3" . "bring to front") ("gnn" . "group new") ("gxx" . "group explode") ("gpu" . "group purge") ("gaa" . "add to group") ("ssm" . "select similar match") ("`os" . "offset & strech") ("nc" . "ncopy")  ("`t" . "super trim") ("z0" . "zero z coordinate")
 	
 	("`fz" . "find & replace")
 
@@ -117,7 +118,7 @@
       ("main"
         (("[draw]" "open draw & block tools" "@menu:draw") ("[layer]" "open layer & color tools" "@menu:layer")
          ("[xref]" "open xref & smartopen tools" "@menu:xref") ("[text]" "open text & attribute tools" "@menu:text")
-         ("[iso]" "open cadworx & isoclean tools" "@menu:iso") ("[check]" "open check, calc & find tools" "@menu:check")
+         ("[cdx]" "open cadworx & isoclean tools" "@menu:cdx") ("[check]" "open check, calc & find tools" "@menu:check")
          ("[file]" "open file jump, plot & sync" "@menu:file") ("[set]" "views & settings" "@menu:set"))
         (("`q" "" "`q") ("`w" "" "`w") ("`t" "" "`t") ("pl-new" "" "`pln")
          ("blk-x" "" "`bx") ("blk-new" "" "`bn") ("mv-dir" "" "`mv") ("lay-frz" "" "`lf")
@@ -186,7 +187,7 @@
       )
 
       ;; === 5. cadworx & iso clean ===
-      ("iso"
+      ("cdx"
         (("[back]" "return to main dial" "@menu:main") ("iso-cln" "" "ic0") ("tag-0" "" "tag0") ("exp-blk" "" "bx")
          ("iso-skt" "" "isosketch") ("nga" "" "nga") ("cdc" "" "cdc") ("clamp-i" "" "hd2i"))
         (("sysvis" "" "ensysvis") ("ioo" "" "ioo") ("ibb" "" "ibb") ("lpp2" "" "lpp2") ("lpp2c" "" "lpp2c")
